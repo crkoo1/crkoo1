@@ -1,3 +1,6 @@
+## Mechatronics Engineering @ University of Waterloo | Class of 2027
+I build, test and troubleshoot electromechanical systems. Outside engineering, I run businesses that help finance my degree.
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?text=Christopher%20Koo&animation=fadeIn&type=waving&color=gradient&height=100"/>
 </p>
@@ -11,45 +14,16 @@
 </p>
 
 ## Technical Stack
-
-- **Languages**
-  - Python
-  - TypeScript
-  - C
-  - C++
-  - SQL
-  - MATLAB
-
-- **Frameworks & Tools**
-  - Next.js
-  - Redis
-  - SolidWorks, Onshape & Fusion 360
-  - ANSYS
-  - Arduino & ESP32
-  - PCB Design & Assembly using KiCAD
-  - 3D Printing & CNC Machining
+- **Programming:** Python, C, C++, TypeScript, SQL, MATLAB
+- **Testing & Reliability:** Test Automation, Reliability Testing, Root Cause Analysis, Failure Analysis, DFMEA
+- **Embedded Systems:** STM32, ESP32, Arduino, Raspberry Pi
+- **Electronics:** KiCad, PCB Design & Assembly, Soldering, Oscilloscopes
+- **Communication Protocols:** CAN Bus, UART, I2C, SPI, Bluetooth/BLE, Cellular Networks
+- **Mechanical Design:** SolidWorks, Onshape, Fusion 360, GD&T, DFMA
+- **Simulation & Controls:** ANSYS, Simulink, Feedback Control
+- **Manufacturing:** 3D Printing, CNC Machining, Test Fixture Design
+- **Data & Web:** BigQuery, Next.js, Redis, Excel
 
 ## Ventures and Operations
-
-- [Boyu Protrade](https://boyuprotrade.com/) — Full-stack e-commerce engine & admin platform
+- **[Boyu Protrade](https://boyuprotrade.com/)** — Full-stack e-commerce engine & admin platform
 - **Airbnb Operations** — Automated short-term rental management to finance my engineering degree
-
-## Domain Focus
-
-- Hardware-Software Integration
-- Full-Stack Web Architecture
-- Control Systems
-- Embedded Systems & IoT
-- Reliability Engineering & Testing
-
-## Off Screen
-
-- Bouldering
-- Football (Soccer)
-- Strategy Games
-
-## Languages
-
-- English
-- French
-- Mandarin
