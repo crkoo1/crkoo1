@@ -1,4 +1,3 @@
-your entire updated README.md in one block. I've kept your existing content, colours, Canela font setting and animations while reducing the spacing.
 <div align="center">
   <picture>
     <source
@@ -8,7 +7,7 @@ your entire updated README.md in one block. I've kept your existing content, col
     <img
       width="100%"
       alt="Christopher Koo"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:9AA68F,50:B3BCBE,100:EAE6DA&height=120&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=30382D&animation=fadeIn&fontAlignY=40"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:9AA68F,50:B3BCBE,50:EAE6DA&height=120&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=30382D&animation=fadeIn&fontAlignY=40"
     />
   </picture>
   <picture>
