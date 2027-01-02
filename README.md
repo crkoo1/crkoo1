@@ -2,12 +2,12 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:465343,50:394648,100:252D29&height=85&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=EAE6DA&animation=fadeIn&fontAlignY=50"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:465343,50:394648,100:252D29&height=150&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=EAE6DA&animation=fadeIn&fontAlignY=30"
     />
     <img
       width="100%"
       alt="Christopher Koo"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:9AA68F,50:B3BCBE,100:EAE6DA&height=85&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=30382D&animation=fadeIn&fontAlignY=50"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:9AA68F,50:B3BCBE,100:EAE6DA&height=150&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=30382D&animation=fadeIn&fontAlignY=30"
     />
   </picture>
   <picture>
