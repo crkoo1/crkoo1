@@ -1,25 +1,32 @@
-<p align="center">
+your entire updated README.md in one block. I've kept your existing content, colours, Canela font setting and animations while reducing the spacing.
+<div align="center">
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:465343,50:394648,100:252D29&height=150&text=Christopher%20Koo&fontSize=60&fontFamily=Canela&fontColor=EAE6DA&animation=fadeIn&fontAlignY=40"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:465343,50:394648,100:252D29&height=120&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=EAE6DA&animation=fadeIn&fontAlignY=40"
     />
     <img
       width="100%"
       alt="Christopher Koo"
-      src="https://capsule-render.vercel.app/api?type=waving&color=0:9AA68F,50:B3BCBE,100:EAE6DA&height=150&text=Christopher%20Koo&fontSize=60&fontFamily=Canela&fontColor=30382D&animation=fadeIn&fontAlignY=40"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:9AA68F,50:B3BCBE,100:EAE6DA&height=120&text=Christopher%20Koo&fontSize=55&fontFamily=Canela&fontColor=30382D&animation=fadeIn&fontAlignY=40"
     />
   </picture>
-</p>
-
-<p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake.svg" />
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake-dark.svg"
+    />
+    <source
+      media="(prefers-color-scheme: light)"
+      srcset="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake.svg"
+    />
+    <img
+      width="90%"
+      alt="GitHub contribution grid snake animation"
+      src="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake.svg"
+    />
   </picture>
-</p>
-
+</div
 ## Mechatronics Engineering @ University of Waterloo | Class of 2027
 I build, test and troubleshoot electromechanical systems. Outside engineering, I run businesses that help finance my degree.
 
