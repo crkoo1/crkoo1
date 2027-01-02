@@ -16,7 +16,7 @@
       srcset="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake-dark.svg"
     />
     <img
-      width="90%"
+      width="100%"
       alt="GitHub contribution grid snake animation"
       src="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake.svg"
     />
@@ -27,6 +27,7 @@
 I build, test and troubleshoot electromechanical systems. Outside engineering, I run businesses that help finance my degree.
 
 ## Technical Stack
+
 - **Programming:** Python, C, C++, TypeScript, SQL, MATLAB
 - **Testing & Reliability:** Test Automation, Reliability Testing, Root Cause Analysis, Failure Analysis, DFMEA
 - **Embedded Systems:** STM32, ESP32, Arduino, Raspberry Pi
@@ -38,5 +39,6 @@ I build, test and troubleshoot electromechanical systems. Outside engineering, I
 - **Data & Web:** BigQuery, Next.js, Redis, Excel
 
 ## Ventures and Operations
+
 - **[Boyu Protrade](https://boyuprotrade.com/)** — Full-stack e-commerce engine & admin platform
 - **Airbnb Operations** — Automated short-term rental management to finance my engineering degree
