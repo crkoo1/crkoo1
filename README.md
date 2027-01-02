@@ -1,9 +1,20 @@
+<p align="center">
+  <picture>
+    <source
+      media="(prefers-color-scheme: dark)"
+      srcset="https://capsule-render.vercel.app/api?type=waving&color=0:465343,50:394648,100:252D29&height=150&text=Christopher%20Koo&fontSize=60&fontFamily=Canela&fontColor=EAE6DA&animation=fadeIn&fontAlignY=40"
+    />
+    <img
+      width="100%"
+      alt="Christopher Koo"
+      src="https://capsule-render.vercel.app/api?type=waving&color=0:9AA68F,50:B3BCBE,100:EAE6DA&height=150&text=Christopher%20Koo&fontSize=60&fontFamily=Canela&fontColor=30382D&animation=fadeIn&fontAlignY=40"
+    />
+  </picture>
+</p>
+
 ## Mechatronics Engineering @ University of Waterloo | Class of 2027
 I build, test and troubleshoot electromechanical systems. Outside engineering, I run businesses that help finance my degree.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Christopher%20Koo&animation=fadeIn&type=waving&color=gradient&height=100"/>
-</p>
 
 <p align="center">
   <picture>
