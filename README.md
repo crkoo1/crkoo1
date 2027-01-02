@@ -12,10 +12,6 @@
   </picture>
 </p>
 
-## Mechatronics Engineering @ University of Waterloo | Class of 2027
-I build, test and troubleshoot electromechanical systems. Outside engineering, I run businesses that help finance my degree.
-
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake-dark.svg" />
@@ -23,6 +19,9 @@ I build, test and troubleshoot electromechanical systems. Outside engineering, I
     <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/crkoo1/crkoo1/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
+
+## Mechatronics Engineering @ University of Waterloo | Class of 2027
+I build, test and troubleshoot electromechanical systems. Outside engineering, I run businesses that help finance my degree.
 
 ## Technical Stack
 - **Programming:** Python, C, C++, TypeScript, SQL, MATLAB
